@@ -52,7 +52,7 @@ experiments/       what comes after a test: results, AWS numbers, tables, charts
   scripts/collect_cloudwatch.py
   analysis/analyze.py
   results/raw/, results/summary/, analysis/figures/
-scripts/           deploy.sh, teardown.sh
+scripts/           deploy.sh, run_all.sh (every test, then collect and analyze), teardown.sh
 docs/
 ```
 
@@ -115,6 +115,7 @@ Do the laptop section's setup first (`go mod tidy`, the Python packages, `make t
    ./loadtest/test3_many.sh stateless
    ./loadtest/test3_many.sh stateful
    ```
+   Or run steps 4 to 6 with one command, `./scripts/run_all.sh` (`make run-all`). It runs the list above in that order, deploys the owner node again for the save-every runs and back (Terraform still asks before each deploy), then waits 5 minutes, collects and analyzes. If it stops, for example when the lab session ends, it prints the `STEPS="..."` to carry on with. `SMOKE=1 ./scripts/run_all.sh` (`make smoke`) is a 30-minute check first: one run of a few cells per test, which the full set later replaces. With `STATELESS_URL` and `STATEFUL_URL` set it runs against servers on your laptop instead.
 5. About 5 minutes after the last run: `python3 experiments/scripts/collect_cloudwatch.py`
 6. `python3 experiments/analysis/analyze.py` writes the tables to `experiments/results/summary/` and the charts to `experiments/analysis/figures/`.
 7. `./scripts/teardown.sh` at the end of every session.
