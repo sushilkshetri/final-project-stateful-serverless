@@ -1,0 +1,28 @@
+# secrets
+.env
+
+# build output and local owner-node data
+bin/
+data/
+*.zip
+
+# terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform.lock.hcl
+
+# per-request records (large) and account-specific names; the summaries in
+# experiments/results/summary are committed
+experiments/results/raw/*.csv.gz
+experiments/results/raw/resources-*.json
+
+# python
+__pycache__/
+.venv/
+
+# os / editors
+.DS_Store
+.vscode/
+.idea/

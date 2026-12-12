@@ -1,0 +1,10 @@
+# Only the Go source goes into each side's image build.
+.git
+.env
+bin
+data
+docs
+experiments
+loadtest
+**/terraform
+.venv
