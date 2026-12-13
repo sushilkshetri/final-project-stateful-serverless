@@ -271,6 +271,32 @@ resource "aws_cloudwatch_dashboard" "main" {
           ]
         }
       },
+      # From the per-request log lines (Logs Insights, run when the dashboard
+      # is opened): where the owner node's time goes.
+      {
+        type = "log", x = 0, y = 12, width = 8, height = 6
+        properties = {
+          title  = "Owner node: queue wait and save time (ms)"
+          region = var.region, view = "timeSeries", stacked = false
+          query  = "SOURCE '${aws_cloudwatch_log_group.app.name}' | filter ispresent(queue_wait_ms) | stats pct(queue_wait_ms, 99) as queue_wait_p99, avg(queue_wait_ms) as queue_wait_avg, avg(save_ms) as save_avg by bin(1m)"
+        }
+      },
+      {
+        type = "log", x = 8, y = 12, width = 8, height = 6
+        properties = {
+          title  = "Owner node: requests per save (batch size)"
+          region = var.region, view = "timeSeries", stacked = false
+          query  = "SOURCE '${aws_cloudwatch_log_group.app.name}' | filter ispresent(batch_size) | stats avg(batch_size) as batch_avg, max(batch_size) as batch_max by bin(1m)"
+        }
+      },
+      {
+        type = "log", x = 16, y = 12, width = 8, height = 6
+        properties = {
+          title  = "Owner node: time inside the service (ms)"
+          region = var.region, view = "timeSeries", stacked = false
+          query  = "SOURCE '${aws_cloudwatch_log_group.app.name}' | filter ispresent(latency_ms) | stats pct(latency_ms, 50) as p50, pct(latency_ms, 99) as p99 by bin(1m)"
+        }
+      },
     ]
   })
 }

@@ -268,6 +268,24 @@ resource "aws_cloudwatch_dashboard" "main" {
           ]
         }
       },
+      # From the per-request log lines (Logs Insights, run when the dashboard
+      # is opened): what lost races cost the service.
+      {
+        type = "log", x = 0, y = 12, width = 12, height = 6
+        properties = {
+          title  = "Service: retries and failed conditional writes"
+          region = var.region, view = "timeSeries", stacked = false
+          query  = "SOURCE '${aws_cloudwatch_log_group.app.name}' | filter ispresent(retries) | stats sum(retries) as retries, sum(condition_failed) as condition_failed by bin(1m)"
+        }
+      },
+      {
+        type = "log", x = 12, y = 12, width = 12, height = 6
+        properties = {
+          title  = "Service: time inside the service (ms)"
+          region = var.region, view = "timeSeries", stacked = false
+          query  = "SOURCE '${aws_cloudwatch_log_group.app.name}' | filter ispresent(latency_ms) | stats pct(latency_ms, 50) as p50, pct(latency_ms, 99) as p99 by bin(1m)"
+        }
+      },
     ]
   })
 }

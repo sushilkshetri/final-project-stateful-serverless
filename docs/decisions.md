@@ -138,6 +138,13 @@ to one of these updates this file too.
   the load balancer's requests, 5xx answers and time to answer, the task's CPU
   and memory, and DynamoDB units, throttles and (stateless) failed conditional
   writes. `collect_cloudwatch.py` saves the same numbers for each run.
+- Under those, each dashboard has Logs Insights panels from the per-request
+  log lines, per minute, so a latency difference can be traced to its cause
+  while a run is going: the time spent inside the service (p50, p99) on both
+  sides; queue wait, save time and batch size on the owner node; retries and
+  failed conditional writes on the stateless side. They are queries, not
+  metrics, so they cost nothing until the dashboard is opened, and then only
+  the (small) amount of log data scanned.
 - Correctness is checked after every booking and counter run from the final
   state of the objects (`analyze.py`). A request that failed may or may not
   have been applied, so a mismatch with failed requests is reported as
