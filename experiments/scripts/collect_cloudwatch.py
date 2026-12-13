@@ -28,9 +28,12 @@ from botocore.exceptions import BotoCoreError, ClientError
 
 RAW = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "raw")
 
+# A stats result named like the field it reads (sum(retries) as retries) comes
+# back empty from Logs Insights, so those two get a _sum name here and are
+# renamed back in collect().
 LOG_QUERY = """filter test = "{run}"
 | stats count(*) as requests, avg(latency_ms) as avg_ms, pct(latency_ms, 50) as p50_ms,
-  pct(latency_ms, 99) as p99_ms, sum(retries) as retries, sum(condition_failed) as condition_failed,
+  pct(latency_ms, 99) as p99_ms, sum(retries) as retries_sum, sum(condition_failed) as condition_failed_sum,
   avg(queue_wait_ms) as queue_wait_avg_ms, pct(queue_wait_ms, 99) as queue_wait_p99_ms,
   avg(batch_size) as batch_avg, max(batch_size) as batch_max, avg(save_ms) as save_avg_ms
   by op, result"""
@@ -67,7 +70,8 @@ def collect(run, res):
 
     data = {"run": run["run"], "window": [start, end], "metrics": metrics(cw, res, start, end)}
     # Log lines are written when requests finish, so look a little past the end.
-    data["logs"] = query(logs, res["log_groups"], start - 60, end + 120, LOG_QUERY.format(run=run["run"]))
+    rows = query(logs, res["log_groups"], start - 60, end + 120, LOG_QUERY.format(run=run["run"]))
+    data["logs"] = [{k.removesuffix("_sum"): v for k, v in row.items()} for row in rows]
     # Sizes the cost calculation needs, so analyze.py works without the
     # account-specific resources file.
     data["sizes"] = {k: res[k] for k in ("task_cpu", "task_memory_mb") if k in res}
