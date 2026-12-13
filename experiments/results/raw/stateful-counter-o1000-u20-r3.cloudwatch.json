@@ -1,0 +1,39 @@
+{
+ "run": "stateful-counter-o1000-u20-r3",
+ "window": [
+  1797160080,
+  1797160140
+ ],
+ "metrics": {
+  "alb_requests": 41946.0,
+  "alb_target_5xx": null,
+  "alb_lcu_avg": 0.017644571999964713,
+  "ecs_cpu_avg": 18.36539037587742,
+  "ecs_cpu_max": 37.96645736694336,
+  "ecs_memory_max": 9.27734375,
+  "dynamodb_read_units": 2.0,
+  "dynamodb_write_units": 41946.0,
+  "dynamodb_read_throttles": null,
+  "dynamodb_write_throttles": null,
+  "dynamodb_condition_failed": null
+ },
+ "logs": [
+  {
+   "op": "add",
+   "result": "ok",
+   "requests": "30991",
+   "avg_ms": "4.0561",
+   "p50_ms": "3.9062",
+   "p99_ms": "7.5679",
+   "queue_wait_avg_ms": "0.01499",
+   "queue_wait_p99_ms": "0.02502",
+   "batch_avg": "1",
+   "batch_max": "1",
+   "save_avg_ms": "4.0277"
+  }
+ ],
+ "sizes": {
+  "task_cpu": 1024,
+  "task_memory_mb": 2048
+ }
+}

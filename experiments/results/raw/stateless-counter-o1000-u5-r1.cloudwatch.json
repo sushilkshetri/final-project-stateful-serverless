@@ -1,0 +1,35 @@
+{
+ "run": "stateless-counter-o1000-u5-r1",
+ "window": [
+  1797156960,
+  1797157020
+ ],
+ "metrics": {
+  "alb_requests": 12768.0,
+  "alb_target_5xx": null,
+  "alb_lcu_avg": 0.005400447999989199,
+  "ecs_cpu_avg": 13.655574321746826,
+  "ecs_cpu_max": 16.982912063598633,
+  "ecs_memory_max": 0.48828125,
+  "dynamodb_read_units": 0.0,
+  "dynamodb_write_units": 12767.0,
+  "dynamodb_read_throttles": null,
+  "dynamodb_write_throttles": null,
+  "dynamodb_condition_failed": null
+ },
+ "logs": [
+  {
+   "op": "add",
+   "result": "ok",
+   "requests": "7883",
+   "avg_ms": "3.9552",
+   "p50_ms": "3.8394",
+   "p99_ms": "6.125",
+   "queue_wait_p99_ms": "0"
+  }
+ ],
+ "sizes": {
+  "task_cpu": 1024,
+  "task_memory_mb": 2048
+ }
+}
