@@ -1,0 +1,35 @@
+{
+ "run": "stateless-counter-o1-u20-r1",
+ "window": [
+  1797156600,
+  1797156660
+ ],
+ "metrics": {
+  "alb_requests": 42304.0,
+  "alb_target_5xx": null,
+  "alb_lcu_avg": 0.01775922899996448,
+  "ecs_cpu_avg": 35.00262641906738,
+  "ecs_cpu_max": 55.000579833984375,
+  "ecs_memory_max": 0.5859375,
+  "dynamodb_read_units": 0.0,
+  "dynamodb_write_units": 42303.0,
+  "dynamodb_read_throttles": null,
+  "dynamodb_write_throttles": 28.0,
+  "dynamodb_condition_failed": null
+ },
+ "logs": [
+  {
+   "op": "add",
+   "result": "ok",
+   "requests": "30983",
+   "avg_ms": "4.4021",
+   "p50_ms": "3.734",
+   "p99_ms": "7.1585",
+   "queue_wait_p99_ms": "0"
+  }
+ ],
+ "sizes": {
+  "task_cpu": 1024,
+  "task_memory_mb": 2048
+ }
+}

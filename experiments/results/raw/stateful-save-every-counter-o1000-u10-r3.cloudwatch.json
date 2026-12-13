@@ -1,0 +1,39 @@
+{
+ "run": "stateful-save-every-counter-o1000-u10-r3",
+ "window": [
+  1797162000,
+  1797162060
+ ],
+ "metrics": {
+  "alb_requests": 25761.0,
+  "alb_target_5xx": null,
+  "alb_lcu_avg": null,
+  "ecs_cpu_avg": 34.271551767985024,
+  "ecs_cpu_max": 34.71195602416992,
+  "ecs_memory_max": 7.12890625,
+  "dynamodb_read_units": 11.0,
+  "dynamodb_write_units": 25760.0,
+  "dynamodb_read_throttles": null,
+  "dynamodb_write_throttles": null,
+  "dynamodb_condition_failed": null
+ },
+ "logs": [
+  {
+   "op": "add",
+   "result": "ok",
+   "requests": "15936",
+   "avg_ms": "3.6039",
+   "p50_ms": "3.5218",
+   "p99_ms": "6.2506",
+   "queue_wait_avg_ms": "0.01126",
+   "queue_wait_p99_ms": "0.02601",
+   "batch_avg": "1",
+   "batch_max": "1",
+   "save_avg_ms": "3.567"
+  }
+ ],
+ "sizes": {
+  "task_cpu": 1024,
+  "task_memory_mb": 2048
+ }
+}
