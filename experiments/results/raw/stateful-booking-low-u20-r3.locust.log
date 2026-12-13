@@ -1,0 +1,84 @@
+[2026-12-13 12:50:51,174] archlinux/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-13 12:50:51,217] archlinux/INFO/locust.runners: archlinux_b9b2700eb06a4534913db7168ec0d253 (index 0) reported as ready. 1 workers connected.
+[2026-12-13 12:50:51,218] archlinux/INFO/locust.runners: archlinux_122ab3c21faf4b3884646787945adba0 (index 1) reported as ready. 2 workers connected.
+[2026-12-13 12:50:51,379] archlinux/INFO/locust.runners: archlinux_bee1b872a7dc4042918c20a9f1e579e0 (index 2) reported as ready. 3 workers connected.
+[2026-12-13 12:50:51,380] archlinux/INFO/locust.runners: archlinux_7b315ebaa83945c39293af247b1d432e (index 3) reported as ready. 4 workers connected.
+[2026-12-13 12:50:51,380] archlinux/INFO/locust.runners: archlinux_c3ec48609e054b9d8598620db15b747a (index 4) reported as ready. 5 workers connected.
+[2026-12-13 12:50:51,382] archlinux/INFO/locust.runners: archlinux_411e876fd7de45bbb06eecb0e0166bed (index 5) reported as ready. 6 workers connected.
+[2026-12-13 12:50:51,383] archlinux/INFO/locust.runners: archlinux_a573138743c347cca339f8cde39cdb9c (index 6) reported as ready. 7 workers connected.
+[2026-12-13 12:50:51,384] archlinux/INFO/locust.runners: archlinux_a571f93503b44689bdbe25a17212916d (index 7) reported as ready. 8 workers connected.
+[2026-12-13 12:50:51,386] archlinux/INFO/locust.runners: archlinux_8f99a321a22e4239b0eb5ed508e46f8b (index 8) reported as ready. 9 workers connected.
+[2026-12-13 12:50:51,388] archlinux/INFO/locust.runners: archlinux_24a2f752101f4072833d46811dcf79eb (index 9) reported as ready. 10 workers connected.
+[2026-12-13 12:50:51,389] archlinux/INFO/locust.runners: archlinux_80b16a94dfd942e7985b0a1f3c9b779e (index 10) reported as ready. 11 workers connected.
+[2026-12-13 12:50:51,392] archlinux/INFO/locust.runners: archlinux_3470bb92416a465da8d902864e8ec529 (index 11) reported as ready. 12 workers connected.
+[2026-12-13 12:50:51,393] archlinux/INFO/locust.runners: archlinux_119b206401074c3a825add3c692e622b (index 12) reported as ready. 13 workers connected.
+[2026-12-13 12:50:51,395] archlinux/INFO/locust.runners: archlinux_95bc9aa1219749298d0266cd9424ed6c (index 13) reported as ready. 14 workers connected.
+[2026-12-13 12:50:51,397] archlinux/INFO/locust.runners: archlinux_34cbda589b334473a8da63420e25d3a3 (index 14) reported as ready. 15 workers connected.
+[2026-12-13 12:50:51,397] archlinux/INFO/locust.runners: archlinux_ca930c42ec0546b2aa4127611f6c1dac (index 15) reported as ready. 16 workers connected.
+[2026-12-13 12:50:52,217] archlinux/INFO/locust.main: Run time limit set to 70 seconds
+[2026-12-13 12:50:52,218] archlinux/INFO/locust.runners: Sending spawn jobs of 20 users at 20.00 spawn rate to 16 ready workers
+[2026-12-13 12:50:52,230] archlinux/INFO/locust.runners: All users spawned: {"BookingUser": 20} (20 total users)
+[2026-12-13 12:52:02,220] archlinux/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,221] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,224] archlinux/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-13 12:52:02,236] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,236] archlinux/INFO/locust.runners: Worker 'archlinux_7b315ebaa83945c39293af247b1d432e' (index 3) quit. 0 workers ready.
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.runners: Worker 'archlinux_119b206401074c3a825add3c692e622b' (index 12) quit. 0 workers ready.
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,240] archlinux/INFO/locust.runners: Worker 'archlinux_34cbda589b334473a8da63420e25d3a3' (index 14) quit. 0 workers ready.
+[2026-12-13 12:52:02,241] archlinux/INFO/locust.runners: Worker 'archlinux_80b16a94dfd942e7985b0a1f3c9b779e' (index 10) quit. 0 workers ready.
+[2026-12-13 12:52:02,241] archlinux/INFO/locust.runners: Worker 'archlinux_b9b2700eb06a4534913db7168ec0d253' (index 0) quit. 0 workers ready.
+[2026-12-13 12:52:02,241] archlinux/INFO/locust.runners: Worker 'archlinux_bee1b872a7dc4042918c20a9f1e579e0' (index 2) quit. 0 workers ready.
+[2026-12-13 12:52:02,241] archlinux/INFO/locust.runners: Worker 'archlinux_122ab3c21faf4b3884646787945adba0' (index 1) quit. 0 workers ready.
+[2026-12-13 12:52:02,241] archlinux/INFO/locust.runners: Worker 'archlinux_a573138743c347cca339f8cde39cdb9c' (index 6) quit. 0 workers ready.
+[2026-12-13 12:52:02,241] archlinux/INFO/locust.runners: Worker 'archlinux_8f99a321a22e4239b0eb5ed508e46f8b' (index 8) quit. 0 workers ready.
+[2026-12-13 12:52:02,241] archlinux/INFO/locust.runners: Worker 'archlinux_411e876fd7de45bbb06eecb0e0166bed' (index 5) quit. 0 workers ready.
+[2026-12-13 12:52:02,241] archlinux/INFO/locust.runners: Worker 'archlinux_c3ec48609e054b9d8598620db15b747a' (index 4) quit. 0 workers ready.
+[2026-12-13 12:52:02,241] archlinux/INFO/locust.runners: Worker 'archlinux_3470bb92416a465da8d902864e8ec529' (index 11) quit. 0 workers ready.
+[2026-12-13 12:52:02,241] archlinux/INFO/locust.runners: Worker 'archlinux_95bc9aa1219749298d0266cd9424ed6c' (index 13) quit. 0 workers ready.
+[2026-12-13 12:52:02,241] archlinux/INFO/locust.runners: Worker 'archlinux_24a2f752101f4072833d46811dcf79eb' (index 9) quit. 0 workers ready.
+[2026-12-13 12:52:02,250] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,251] archlinux/INFO/locust.runners: Worker 'archlinux_a571f93503b44689bdbe25a17212916d' (index 7) quit. 0 workers ready.
+[2026-12-13 12:52:02,251] archlinux/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-13 12:52:02,251] archlinux/INFO/locust.runners: Worker 'archlinux_ca930c42ec0546b2aa4127611f6c1dac' (index 15) quit. 0 workers ready.
+[2026-12-13 12:52:02,251] archlinux/INFO/locust.runners: The last worker quit, stopping test.
+[2026-12-13 12:52:03,223] archlinux/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     /events/[id]/book                                                              38484     0(0.00%) |     14      10     224     14 | 1295.01        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     38484     0(0.00%) |     14      10     224     14 | 1295.01        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     /events/[id]/book                                                                      14     15     15     16     16     18     20     22     46     64    220  38484
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                             14     15     15     16     16     18     20     22     46     64    220  38484
+

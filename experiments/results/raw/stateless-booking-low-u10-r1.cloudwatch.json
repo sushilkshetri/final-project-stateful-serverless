@@ -1,0 +1,48 @@
+{
+ "run": "stateless-booking-low-u10-r1",
+ "window": [
+  1797188700,
+  1797188760
+ ],
+ "metrics": {
+  "alb_requests": 12578.0,
+  "alb_target_5xx": null,
+  "alb_lcu_avg": 0.006573578999986853,
+  "ecs_cpu_avg": 12.528577690012753,
+  "ecs_cpu_max": 37.565853118896484,
+  "ecs_memory_max": 0.537109375,
+  "dynamodb_read_units": 12595.0,
+  "dynamodb_write_units": 1357.0,
+  "dynamodb_read_throttles": null,
+  "dynamodb_write_throttles": null,
+  "dynamodb_condition_failed": 17.0
+ },
+ "logs": [
+  {
+   "op": "book",
+   "result": "booked",
+   "requests": "1340",
+   "avg_ms": "6.2254",
+   "p50_ms": "5.98",
+   "p99_ms": "13.4477",
+   "retries": "17",
+   "condition_failed": "17",
+   "queue_wait_p99_ms": "0"
+  },
+  {
+   "op": "book",
+   "result": "limit_reached",
+   "requests": "660",
+   "avg_ms": "2.3218",
+   "p50_ms": "2.222",
+   "p99_ms": "4.0117",
+   "retries": "0",
+   "condition_failed": "0",
+   "queue_wait_p99_ms": "0"
+  }
+ ],
+ "sizes": {
+  "task_cpu": 1024,
+  "task_memory_mb": 2048
+ }
+}

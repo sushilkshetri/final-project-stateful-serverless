@@ -1,0 +1,65 @@
+{
+ "run": "stateful-booking-high-u5-r2",
+ "window": [
+  1797189540,
+  1797189600
+ ],
+ "metrics": {
+  "alb_requests": 7594.0,
+  "alb_target_5xx": null,
+  "alb_lcu_avg": 0.003927371999992145,
+  "ecs_cpu_avg": 3.6363220056518912,
+  "ecs_cpu_max": 7.306454658508301,
+  "ecs_memory_max": 0.439453125,
+  "dynamodb_read_units": 0.0,
+  "dynamodb_write_units": 90.0,
+  "dynamodb_read_throttles": null,
+  "dynamodb_write_throttles": null,
+  "dynamodb_condition_failed": null
+ },
+ "logs": [
+  {
+   "op": "book",
+   "result": "sold_out",
+   "requests": "1852",
+   "avg_ms": "0.04877",
+   "p50_ms": "0.04002",
+   "p99_ms": "0.1932",
+   "queue_wait_avg_ms": "0.007895",
+   "queue_wait_p99_ms": "0.05",
+   "batch_avg": "1.0535",
+   "batch_max": "2",
+   "save_avg_ms": "0.001913"
+  },
+  {
+   "op": "book",
+   "result": "booked",
+   "requests": "100",
+   "avg_ms": "4.8193",
+   "p50_ms": "4.1466",
+   "p99_ms": "7.9882",
+   "queue_wait_avg_ms": "1.037",
+   "queue_wait_p99_ms": "3.932",
+   "batch_avg": "1.37",
+   "batch_max": "3",
+   "save_avg_ms": "3.6794"
+  },
+  {
+   "op": "book",
+   "result": "limit_reached",
+   "requests": "48",
+   "avg_ms": "1.6538",
+   "p50_ms": "0.055",
+   "p99_ms": "8.332",
+   "queue_wait_avg_ms": "0.6673",
+   "queue_wait_p99_ms": "4.356",
+   "batch_avg": "1.2917",
+   "batch_max": "2",
+   "save_avg_ms": "0.9402"
+  }
+ ],
+ "sizes": {
+  "task_cpu": 1024,
+  "task_memory_mb": 2048
+ }
+}
