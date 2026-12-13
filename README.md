@@ -24,6 +24,30 @@ The load stays at 20 simulated users or fewer, the most we told the course staff
 
 [docs/experiment-plan.md](docs/experiment-plan.md) has the exact setup and how each number is computed, [docs/decisions.md](docs/decisions.md) every design choice and why, and [docs/architecture.md](docs/architecture.md) how one request flows through each side.
 
+## Results
+
+114 runs on AWS (us-west-2), 3 per cell, 0 errors, and all 90 correctness checks passed (no overselling, no lost updates). Numbers below are at 20 users, the mean of 3 runs, from [`experiments/results/summary/cells.csv`](experiments/results/summary/cells.csv).
+
+| Test | Stateless | Owner, batched | What it shows |
+|---|---|---|---|
+| 1. One hot counter | 1,033 rps, $0.65 per million | 956 rps, $0.20 per million | Batching (about 5.5 adds per save) makes the owner about 3× cheaper at nearly the same speed. Saving every request drops it to 271 rps. |
+| 2. Booking, one hot event | 318 failed writes, sold out in 592 ms, p99 161 ms | 0 failed writes, sold out in 172 ms, p99 81 ms | Under contention the stateless side retries; the owner doesn't. Stateless also used 72% CPU vs 22%. |
+| 2. Booking, 100 events | p99 32 ms | p99 29 ms | With little contention the two tie. |
+| 3. 100,000 counters | 289 rps, $0.685 per million | 269 rps, $0.739 per million | With load spread out, the owner has 5 to 7% less throughput and costs up to 8% more; its memory reached 79% of 2 GB. |
+
+**In short:** a single owner per object wins when many requests hit the same object, and only because it batches its saves. When load is spread across many objects, the stateless design is slightly faster and cheaper.
+
+![Test 1](docs/report/figures/test1-counter.png)
+![Test 2](docs/report/figures/test2-booking.png)
+![Test 3](docs/report/figures/test3-many.png)
+
+## Reports and slides
+
+- [Experiments report](docs/report/experiments-report.pdf)
+- [Slides](docs/report/slides.pdf)
+- [Project management](docs/report/project-management.md) ([PDF](docs/report/project-management.pdf)): timeline, who did what, and how the plan changed
+- [Proposal](docs/proposal/HW9-Project-Liftoff-Group7.pdf)
+
 ## How the code is organized
 
 ```
@@ -124,4 +148,9 @@ Each run takes about 2 minutes (3 for many objects), because it fills whole minu
 
 ## Team
 
-Omogbare Ekpenga, Jaymin Chang, Weitong Huang, Sushil Khati Chhetri
+- **Sushil Khati Chhetri:** rebuilt both sides on Fargate, the tests and the deploy scripts
+- **Omogbare Ekpenga:** reviews and merges, the run-all script and dashboards, ran test 3
+- **Weitong Huang:** ran tests 1 and 2, wrote the experiments report
+- **Jaymin Chang:** the stateless baseline design, local checks of the tests, PR reviews, project management write-up
+
+The [project management doc](docs/report/project-management.md) has the full breakdown.
