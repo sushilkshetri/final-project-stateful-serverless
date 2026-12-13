@@ -1,0 +1,39 @@
+{
+ "run": "stateful-many-o100000-u10-r2",
+ "window": [
+  1797118860,
+  1797118980
+ ],
+ "metrics": {
+  "alb_requests": 15392.0,
+  "alb_target_5xx": null,
+  "alb_lcu_avg": null,
+  "ecs_cpu_avg": 14.432400862375896,
+  "ecs_cpu_max": 16.379993438720703,
+  "ecs_memory_max": 35.05859375,
+  "dynamodb_read_units": 11992.0,
+  "dynamodb_write_units": 15391.0,
+  "dynamodb_read_throttles": null,
+  "dynamodb_write_throttles": null,
+  "dynamodb_condition_failed": null
+ },
+ "logs": [
+  {
+   "op": "add",
+   "result": "ok",
+   "requests": "11727",
+   "avg_ms": "61.8404",
+   "p50_ms": "60.5699",
+   "p99_ms": "89.9279",
+   "queue_wait_avg_ms": "2.1138",
+   "queue_wait_p99_ms": "4.3672",
+   "batch_avg": "1",
+   "batch_max": "1",
+   "save_avg_ms": "4.0451"
+  }
+ ],
+ "sizes": {
+  "task_cpu": 1024,
+  "task_memory_mb": 2048
+ }
+}

@@ -1,0 +1,52 @@
+[2026-12-12 14:43:51,610] Omogbare/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-12 14:43:51,772] Omogbare/INFO/locust.runners: Omogbare_6c319ab91fc94fc2a556dacb41b2f6ba (index 0) reported as ready. 1 workers connected.
+[2026-12-12 14:43:51,793] Omogbare/INFO/locust.runners: Omogbare_e805474b430048aebb8e0b62063fc2c4 (index 1) reported as ready. 2 workers connected.
+[2026-12-12 14:43:51,796] Omogbare/INFO/locust.runners: Omogbare_1ecd84570ed549768cd7073b01701066 (index 2) reported as ready. 3 workers connected.
+[2026-12-12 14:43:51,796] Omogbare/INFO/locust.runners: Omogbare_9a75a35095f1471ba10bcff6a539cd4f (index 3) reported as ready. 4 workers connected.
+[2026-12-12 14:43:51,927] Omogbare/INFO/locust.runners: Omogbare_cc0e5b2fb0cb421e9fbb70e5ad027505 (index 4) reported as ready. 5 workers connected.
+[2026-12-12 14:43:51,932] Omogbare/INFO/locust.runners: Omogbare_b69f821f902645f2b57dd44b1f0c2582 (index 5) reported as ready. 6 workers connected.
+[2026-12-12 14:43:51,935] Omogbare/INFO/locust.runners: Omogbare_35525ff38bf84cde9bb3a844bf048206 (index 6) reported as ready. 7 workers connected.
+[2026-12-12 14:43:51,941] Omogbare/INFO/locust.runners: Omogbare_a29a35fbd4b64d2ba935ed515664138b (index 7) reported as ready. 8 workers connected.
+[2026-12-12 14:43:52,762] Omogbare/INFO/locust.main: Run time limit set to 130 seconds
+[2026-12-12 14:43:52,763] Omogbare/INFO/locust.runners: Sending spawn jobs of 10 users at 10.00 spawn rate to 8 ready workers
+[2026-12-12 14:43:53,783] Omogbare/INFO/locust.runners: Spawning is complete and report waittime is expired, but not all reports received from workers: {"ManyUser": 0} (0 total users)
+[2026-12-12 14:46:02,763] Omogbare/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-12 14:46:02,766] Omogbare/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-12 14:46:02,766] Omogbare/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-12 14:46:02,766] Omogbare/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-12 14:46:02,766] Omogbare/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-12 14:46:02,766] Omogbare/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-12 14:46:02,766] Omogbare/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-12 14:46:02,767] Omogbare/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-12 14:46:02,776] Omogbare/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-12 14:46:02,858] Omogbare/INFO/locust.runners: Worker 'Omogbare_b69f821f902645f2b57dd44b1f0c2582' (index 5) quit. 0 workers ready.
+[2026-12-12 14:46:02,858] Omogbare/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-12 14:46:02,858] Omogbare/INFO/locust.runners: Worker 'Omogbare_e805474b430048aebb8e0b62063fc2c4' (index 1) quit. 0 workers ready.
+[2026-12-12 14:46:02,859] Omogbare/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-12 14:46:02,859] Omogbare/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-12 14:46:02,859] Omogbare/INFO/locust.runners: Worker 'Omogbare_a29a35fbd4b64d2ba935ed515664138b' (index 7) quit. 0 workers ready.
+[2026-12-12 14:46:02,859] Omogbare/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-12 14:46:02,860] Omogbare/INFO/locust.runners: Worker 'Omogbare_6c319ab91fc94fc2a556dacb41b2f6ba' (index 0) quit. 0 workers ready.
+[2026-12-12 14:46:02,860] Omogbare/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-12 14:46:02,860] Omogbare/INFO/locust.runners: Worker 'Omogbare_35525ff38bf84cde9bb3a844bf048206' (index 6) quit. 0 workers ready.
+[2026-12-12 14:46:02,861] Omogbare/INFO/locust.runners: Worker 'Omogbare_9a75a35095f1471ba10bcff6a539cd4f' (index 3) quit. 0 workers ready.
+[2026-12-12 14:46:02,861] Omogbare/INFO/locust.runners: Worker 'Omogbare_1ecd84570ed549768cd7073b01701066' (index 2) quit. 0 workers ready.
+[2026-12-12 14:46:02,861] Omogbare/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-12 14:46:02,862] Omogbare/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-12 14:46:02,865] Omogbare/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-12 14:46:02,866] Omogbare/INFO/locust.runners: Worker 'Omogbare_cc0e5b2fb0cb421e9fbb70e5ad027505' (index 4) quit. 0 workers ready.
+[2026-12-12 14:46:02,866] Omogbare/INFO/locust.runners: The last worker quit, stopping test.
+[2026-12-12 14:46:03,768] Omogbare/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     /counters/[id]/add                                                             18056     0(0.00%) |     68      50     279     67 |  141.86        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     18056     0(0.00%) |     68      50     279     67 |  141.86        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     /counters/[id]/add                                                                     67     68     69     70     75     83     95    110    180    280    280  18056
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                             67     68     69     70     75     83     95    110    180    280    280  18056
+
