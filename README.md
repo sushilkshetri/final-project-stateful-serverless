@@ -41,9 +41,10 @@ The load stays at 20 simulated users or fewer, the most we told the course staff
 ![Test 2](docs/report/figures/test2-booking.png)
 ![Test 3](docs/report/figures/test3-many.png)
 
-## Reports
+## Reports and slides
 
 - [Experiments report](docs/report/experiments-report.pdf)
+- [Slides](docs/report/slides.pdf)
 - [Project management](docs/report/project-management.md) ([PDF](docs/report/project-management.pdf)): timeline, who did what, and how the plan changed
 - [Proposal](docs/proposal/HW9-Project-Liftoff-Group7.pdf)
 
