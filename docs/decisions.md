@@ -20,8 +20,8 @@ to one of these updates this file too.
   variable.
 - The load stays small: at most 20 simulated users at a time, which is what
   we told the course staff we would use.
-- The Dec 10 runs used Lambda. They are kept as preliminary data and are not
-  mixed with these runs.
+- The Dec 10 runs used Lambda. They are not part of these results and are
+  not in this repo.
 
 ## Why there is no chat test
 - The proposal had a fourth test, chat broadcast. We dropped it: the
